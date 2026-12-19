@@ -1,0 +1,20 @@
+name: Diagnostic evidence
+description: Report a measured execution difference
+body:
+  - type: markdown
+    attributes:
+      value: Review your exported evidence for private information. Do not submit synthetic output as an observed incident.
+  - type: textarea
+    id: evidence
+    attributes:
+      label: WINREPRO issue.md (reviewed)
+      description: Paste your sanitized report, plus the minimal reproduction and expected behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Relevant context
+      description: Agent version, whether you used native Codex, and whether the same behavior is reproducible in the full agent.
+    validations:
+      required: true

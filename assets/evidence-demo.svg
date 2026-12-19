@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+<rect width="1200" height="720" rx="24" fill="#0B111C"/>
+<rect x="30" y="30" width="1140" height="660" rx="20" fill="none" stroke="#28364B"/>
+<g font-family="Arial,sans-serif">
+<text x="64" y="91" font-size="25" font-weight="bold" letter-spacing="3" fill="#E7EFFA">WINREPRO</text>
+<text x="1135" y="90" text-anchor="end" font-size="18" fill="#8E9DB3">SYNTHETIC / EVIDENCE CARD</text>
+<text x="64" y="161" font-size="42" font-weight="bold" fill="#F2F6FC">3 context divergence(s)</text>
+<text x="64" y="205" font-size="20" fill="#9AABC3">Windows · codex-sandbox-windows · version unknown</text>
+<path d="M64 242H1136" stroke="#28364B"/>
+<text x="64" y="280" font-size="16" fill="#9AABC3">FIXED PROBE</text><text x="710" y="280" font-size="16" fill="#9AABC3">HOST</text><text x="940" y="280" font-size="16" fill="#9AABC3">SANDBOX</text>
+<text x="64" y="321" font-size="22" fill="#DCE6F5">python.spawn</text>
+<circle cx="693" cy="314" r="5" fill="#64E7B3"/><text x="710" y="321" font-size="19" fill="#64E7B3">PASS</text>
+<circle cx="923" cy="314" r="5" fill="#FF838A"/><text x="940" y="321" font-size="19" fill="#FF838A">FAIL</text>
+<text x="64" y="368" font-size="22" fill="#DCE6F5">fixture.read</text>
+<circle cx="693" cy="361" r="5" fill="#64E7B3"/><text x="710" y="368" font-size="19" fill="#64E7B3">PASS</text>
+<circle cx="923" cy="361" r="5" fill="#FF838A"/><text x="940" y="368" font-size="19" fill="#FF838A">FAIL</text>
+<text x="64" y="415" font-size="22" fill="#DCE6F5">shell.cmd</text>
+<circle cx="693" cy="408" r="5" fill="#64E7B3"/><text x="710" y="415" font-size="19" fill="#64E7B3">PASS</text>
+<circle cx="923" cy="408" r="5" fill="#64E7B3"/><text x="940" y="415" font-size="19" fill="#64E7B3">PASS</text>
+<text x="64" y="462" font-size="22" fill="#DCE6F5">shell.powershell</text>
+<circle cx="693" cy="455" r="5" fill="#64E7B3"/><text x="710" y="462" font-size="19" fill="#64E7B3">PASS</text>
+<circle cx="923" cy="455" r="5" fill="#FF838A"/><text x="940" y="462" font-size="19" fill="#FF838A">FAIL</text>
+<text x="64" y="509" font-size="22" fill="#DCE6F5">git.version</text>
+<circle cx="693" cy="502" r="5" fill="#64E7B3"/><text x="710" y="509" font-size="19" fill="#64E7B3">PASS</text>
+<circle cx="923" cy="502" r="5" fill="#64E7B3"/><text x="940" y="509" font-size="19" fill="#64E7B3">PASS</text>
+<text x="64" y="556" font-size="22" fill="#DCE6F5">node.version</text>
+<circle cx="693" cy="549" r="5" fill="#64E7B3"/><text x="710" y="556" font-size="19" fill="#64E7B3">PASS</text>
+<circle cx="923" cy="549" r="5" fill="#64E7B3"/><text x="940" y="556" font-size="19" fill="#64E7B3">PASS</text>
+<path d="M64 596H1136" stroke="#28364B"/>
+<text x="64" y="630" font-size="18" fill="#9AABC3">Differential evidence, not a root-cause verdict.</text>
+<text x="64" y="655" font-size="16" fill="#75869E">Fixed probes · Local-first · No raw logs</text>
+</g></svg>

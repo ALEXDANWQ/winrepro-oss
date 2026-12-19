@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "tool_version": "0.1.0",
+  "kind": "synthetic",
+  "platform": "Windows",
+  "agent": "codex-sandbox-windows",
+  "agent_version": null,
+  "timeout_s": 10,
+  "probes": [
+    {
+      "id": "python.spawn",
+      "host": {
+        "state": "pass",
+        "duration_ms": 30,
+        "exit_code": 0
+      },
+      "agent": {
+        "state": "fail",
+        "duration_ms": 90,
+        "exit_code": 1
+      },
+      "finding": "context_divergence"
+    },
+    {
+      "id": "fixture.read",
+      "host": {
+        "state": "pass",
+        "duration_ms": 34,
+        "exit_code": 0
+      },
+      "agent": {
+        "state": "fail",
+        "duration_ms": 97,
+        "exit_code": 1
+      },
+      "finding": "context_divergence"
+    },
+    {
+      "id": "shell.cmd",
+      "host": {
+        "state": "pass",
+        "duration_ms": 38,
+        "exit_code": 0
+      },
+      "agent": {
+        "state": "pass",
+        "duration_ms": 60,
+        "exit_code": 0
+      },
+      "finding": "both_pass"
+    },
+    {
+      "id": "shell.powershell",
+      "host": {
+        "state": "pass",
+        "duration_ms": 42,
+        "exit_code": 0
+      },
+      "agent": {
+        "state": "fail",
+        "duration_ms": 111,
+        "exit_code": 1
+      },
+      "finding": "context_divergence"
+    },
+    {
+      "id": "git.version",
+      "host": {
+        "state": "pass",
+        "duration_ms": 46,
+        "exit_code": 0
+      },
+      "agent": {
+        "state": "pass",
+        "duration_ms": 70,
+        "exit_code": 0
+      },
+      "finding": "both_pass"
+    },
+    {
+      "id": "node.version",
+      "host": {
+        "state": "pass",
+        "duration_ms": 50,
+        "exit_code": 0
+      },
+      "agent": {
+        "state": "pass",
+        "duration_ms": 75,
+        "exit_code": 0
+      },
+      "finding": "both_pass"
+    }
+  ]
+}
