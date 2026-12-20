@@ -1,20 +1,16 @@
-# Verification
+# Validation
 
-## 0.2.0 release checks
+## Release 0.2.0
 
-- Install the wheel and source distribution in separate fresh environments.
-- Run the unit suite, the host-only scan and the synthetic demo → verify → compare workflow.
-- The stable scope is the local CLI and report tooling. Native Codex integration remains experimental.
+| Check | Result | Scope |
+| --- | --- | --- |
+| [Public release downloads](https://github.com/ALEXDANWQ/winrepro-oss/releases/tag/v0.2.0) | Wheel and source archive match the published SHA-256 manifest | Package integrity, not a signature |
+| Fresh Linux environment | Published wheel installs offline; 24 unit tests pass; host-only scan writes evidence | Standalone CLI; sandbox side not run |
+| [Public CI for the tagged commit](https://github.com/ALEXDANWQ/winrepro-oss/actions/runs/50603460619) | All six jobs pass on Windows, macOS and Ubuntu across Python 3.10 and 3.13 | Unit tests, host-only scan, synthetic demo and schema verification |
+| [Synthetic review workflow](EVALUATION.md) | Six probes, three matching passes, three divergences; no changes after verification and re-export | Deterministic reference data, not a recorded incident |
 
-## 0.2.0rc2 baseline
+Start with the [installation guide](RELEASE.md) if you have the wheel, or run `python scripts/verify_setup.py` from the repository root to reproduce the synthetic review without installing the project.
 
-- Local Linux: 24 tests, installed-wheel quick start, and correct release-candidate version in exported reports.
-- The native Windows adapter remains unchanged and is not qualified.
+## What remains unverified
 
-## Public cross-platform CI
-
-[Public CI run 50556228380](https://github.com/ALEXDANWQ/winrepro-oss/actions/runs/50556228380) passed all six jobs on Windows, macOS and Ubuntu across Python 3.10 and 3.13. The checks include unit tests, the synthetic demo, schema verification and a host-only scan.
-
-## What still needs validation
-
-Neither the public matrix nor the local smoke run invokes the native Windows Codex adapter. Sample reports are synthetic and do not establish adoption or an observed incident. Use the [review protocol](EVALUATION.md) to reproduce and score the current example.
+The optional native Windows Codex adapter is experimental and not covered by the CI matrix. Synthetic results do not establish native compatibility, demonstrate a real incident, measure field performance or establish third-party adoption. See [how to interpret an evidence report](READING-REPORTS.md).
