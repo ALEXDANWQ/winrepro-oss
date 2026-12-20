@@ -8,9 +8,9 @@
 
 WINREPRO is a local CLI for maintainers triaging execution failures. It runs fixed commands against synthetic data, compares the results, and exports a report you can review before sharing. It does not collect raw logs or try to repair your system.
 
-[Quick start](#quick-start) · [Evaluate in two minutes](docs/EVALUATION.md) · [Read a report](docs/READING-REPORTS.md) · [Validation](docs/VALIDATION.md) · [Contribute](CONTRIBUTING.md)
+[Download](https://github.com/ALEXDANWQ/winrepro-oss/releases/tag/v0.2.0) · [Quick start](#quick-start) · [Evaluate in two minutes](docs/EVALUATION.md) · [Read a report](docs/READING-REPORTS.md) · [Validation](docs/VALIDATION.md) · [Contribute](CONTRIBUTING.md)
 
-`0.2.0rc2` · Python 3.10+ · Apache-2.0 · No runtime dependencies
+`0.2.0` · Python 3.10+ · Apache-2.0 · No runtime dependencies
 
 ## Quick start
 
@@ -32,6 +32,8 @@ PYTHONPATH=src python3 -m winrepro verify evidence-example/snapshot.json --out e
 ```
 
 You should see a **synthetic** report with six probes: three with matching passes and three with different outcomes. Open `evidence-reviewed/issue.md` for the text report. This example does not test your machine or show a real Codex failure.
+
+For one command that checks the full synthetic round trip without leaving files, run `python scripts/verify_setup.py` from the checkout.
 
 ## Run on your machine
 

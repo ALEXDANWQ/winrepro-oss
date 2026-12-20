@@ -1,6 +1,12 @@
 # Verification
 
-## 0.2.0rc2
+## 0.2.0 release checks
+
+- Install the wheel and source distribution in separate fresh environments.
+- Run the unit suite, the host-only scan and the synthetic demo → verify → compare workflow.
+- The stable scope is the local CLI and report tooling. Native Codex integration remains experimental.
+
+## 0.2.0rc2 baseline
 
 - Local Linux: 24 tests, installed-wheel quick start, and correct release-candidate version in exported reports.
 - The native Windows adapter remains unchanged and is not qualified.

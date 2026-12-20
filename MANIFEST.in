@@ -3,3 +3,4 @@ recursive-include docs *.md
 recursive-include assets *.png *.svg
 recursive-include examples/synthetic *.json *.md *.svg
 recursive-include tests *.py
+include scripts/verify_setup.py

@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.0
+
+- Publish the local scanner, synthetic demo, comparison and report tooling as an installable release.
+- Add a one-command self-check for a source checkout or an installed wheel. It leaves no files on success and does not invoke Codex.
+- Ship the reviewer guide, reference outputs and an explicit download and verification procedure.
+- The optional native Windows Codex adapter remains experimental and outside this release’s stable scope.
+
 ## 0.2.0rc2 — release candidate
 
 - Preserve the release-candidate version in exported snapshots and test cross-version comparison.

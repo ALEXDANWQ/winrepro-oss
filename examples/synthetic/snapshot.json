@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "tool_version": "0.2.0rc2",
+  "tool_version": "0.2.0",
   "kind": "synthetic",
   "platform": "Windows",
   "agent": "codex-sandbox-windows",
