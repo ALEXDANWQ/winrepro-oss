@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.png" alt="WINREPRO: find where execution fails. Compare the same probe on your host and in the sandbox." width="100%" />
+  <img src="assets/hero.png" alt="WINREPRO: Compare Windows runs. Parallel host and sandbox traces highlight the same checkpoint." width="100%" />
 </p>
 
 # WINREPRO
@@ -8,7 +8,7 @@
 
 WINREPRO is a local CLI for maintainers triaging execution failures. It runs fixed commands against synthetic data, compares the results, and exports a report you can review before sharing. It does not collect raw logs or try to repair your system.
 
-[Quick start](#quick-start) · [Read a report](docs/READING-REPORTS.md) · [Validation](docs/VALIDATION.md) · [Contribute](CONTRIBUTING.md)
+[Quick start](#quick-start) · [Evaluate in two minutes](docs/EVALUATION.md) · [Read a report](docs/READING-REPORTS.md) · [Validation](docs/VALIDATION.md) · [Contribute](CONTRIBUTING.md)
 
 `0.2.0rc2` · Python 3.10+ · Apache-2.0 · No runtime dependencies
 
@@ -44,9 +44,9 @@ winrepro scan --out evidence-host
 
 `doctor` checks tool availability without running the probes. `scan` runs the host checks and writes `snapshot.json`, `issue.md`, and `evidence.svg`. Missing tools are recorded as unavailable, not failed. See the [release guide](docs/RELEASE.md) for wheel installation, or the [field-test protocol](docs/FIELD-TEST.md) for the optional native Codex mode on Windows.
 
-## The evidence card
+## Read the evidence
 
-<p align="center"><img src="assets/evidence-demo.png" width="100%" alt="Synthetic WINREPRO evidence card with matching and differing probe outcomes." /></p>
+<p align="center"><img src="assets/evidence-demo.png" width="100%" alt="Synthetic evidence: six probes, three matching passes and three host-to-sandbox divergences." /></p>
 
 [Open the sample issue text](examples/synthetic/issue.md) or [inspect the synthetic JSON](examples/synthetic/snapshot.json). A host pass paired with a sandbox failure is a difference worth investigating. It is not proof of a sandbox bug. Use [the interpretation guide](docs/READING-REPORTS.md) to decide what to do next.
 

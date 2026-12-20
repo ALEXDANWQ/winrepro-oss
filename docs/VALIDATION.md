@@ -5,6 +5,10 @@
 - Local Linux: 24 tests, installed-wheel quick start, and correct release-candidate version in exported reports.
 - The native Windows adapter remains unchanged and is not qualified.
 
+## Public cross-platform CI
+
+[Public CI run 50556228380](https://github.com/ALEXDANWQ/winrepro-oss/actions/runs/50556228380) passed all six jobs on Windows, macOS and Ubuntu across Python 3.10 and 3.13. The checks include unit tests, the synthetic demo, schema verification and a host-only scan.
+
 ## What still needs validation
 
-Run the six-job GitHub Actions matrix on this new repository. Earlier Windows, macOS and Linux checks on the equivalent code were run in a private staging repository and are not linked here. Neither those tests nor the local smoke run invokes the native Windows Codex adapter. Sample reports are synthetic and do not establish adoption or an observed incident.
+Neither the public matrix nor the local smoke run invokes the native Windows Codex adapter. Sample reports are synthetic and do not establish adoption or an observed incident. Use the [review protocol](EVALUATION.md) to reproduce and score the current example.

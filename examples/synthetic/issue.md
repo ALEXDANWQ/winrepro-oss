@@ -1,7 +1,7 @@
 # WINREPRO · Execution evidence
 
 **SYNTHETIC** — Windows / codex-sandbox-windows
-Agent version: `unknown` · Tool: `0.1.0` · Timeout: 10s
+Agent version: `unknown` · Tool: `0.2.0rc2` · Timeout: 10s
 
 **3 context divergence(s)** — host passed, sandbox failed or timed out.
 
